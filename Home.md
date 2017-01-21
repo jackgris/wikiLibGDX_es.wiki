@@ -9,14 +9,14 @@
     - 1.4. [[Juegos creados con Libgdx]]
 
 - 2.[[Configurar su entorno de desarrollo]]
-    - 2.1. [[Crear, ejecutar, depurar y empaquetar su proyecto]]
+    - 2.1. [[Crear, ejecutar, depurar y empaquetar su proyecto|Crear ejecutar depurar y empaquetar su proyecto]]
     - 2.2. [[Eclipse]]
     - 2.3. [[Intellij Idea]]
     - 2.4. [[NetBeans]]
     - 2.5. [[Commandline]]
-    - 2.6. [[Agregando extensiones y librerías de terceros]]
+    - 2.6. [[Agregando extensiones y librerías de terceros|Agregando extensiones y librerias de terceros]]
 
-- 3.[[Trabajando a partir del código]]
+- 3.[[Trabajando a partir del código|Trabajando a partir del codigo]]
     - 3.1. [[Corriendo demos]]
     - 3.2. [[Corriendo tests]]
     - 3.3. [[Construyendo libgdx desde el código fuente]]
