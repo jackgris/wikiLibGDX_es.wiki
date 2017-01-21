@@ -3,7 +3,7 @@
 #**[[¿Buscas ayuda?|Getting Help]]**
 
 - 1.[[Introducción|Introduccion]]
-    - 1.1. [[Objetivos y características]]
+    - 1.1. [[Objetivos y características|Objetivos y caracteristicas]]
     - 1.2. [[Soporte y comunidad]]
     - 1.3. [[Como contribuir]]
     - 1.4. [[Juegos creados con Libgdx]]
