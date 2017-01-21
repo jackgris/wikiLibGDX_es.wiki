@@ -1,0 +1,18 @@
+# 1.2 Soporte y comunidad
+
+Libgdx es un proyecto de tiempo libre (bastante grande) en el que intervienen personas de todo el mundo. Por esto los miembros del equipo no pueden dar soporte individual por e-mail o mensajería instantánea. 
+En lugar de eso queremos centrarnos en el aspecto comunitario dando soporte en foros y en el IRC donde podrá ser ayudado también por otras personas. 
+
+[Foro](http://badlogicgames.com/forum)
+
+IRC: [irc.freenode.net, #libgdx](irc://irc.freenode.net/libgdx)
+
+Por favor no nos envíe mensajes de correo electrónico directamente. Si bien estamos en el IRC a menudo, no podemos garantizar que vamos a poder dar una respuesta inmediata. Su mejor opción es el foro.
+
+Para mantenerse en contacto con los últimos desarrollos visite el [blog](http://www.badlogicgames.com/) o síganos en [Twitter](http://www.twitter.com/badlogicgames)
+
+## Enlaces
+
+- [[Indice|Home]]
+- Sección anterior: [[Objetivos y características]]
+- Siguiente sección: [[Como contribuir]]
