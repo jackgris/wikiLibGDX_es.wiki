@@ -61,6 +61,6 @@ Una vez que están instaladas todas estas herramientas, puede proceder a [crear 
 
 ## Enlaces
 
-- [[Indice]]
+- [[Indice|Home]]
 - Sección anterior: [[Juegos creados con Libgdx]]
 - Siguiente sección: [[Crear, ejecutar, depurar y empaquetar su proyecto|Crear ejecutar depurar y empaquetar su proyecto]]
