@@ -590,4 +590,4 @@ Estas son las extensiones libgdx que se admiten en GWT
 
 - [[Indice|Home]]
 - Sección anterior: [[Commandline]]
-- Siguiente sección: [[Trabajando a partir del código]]
+- Siguiente sección: [[Trabajando a partir del código|Trabajando a partir del codigo]]
