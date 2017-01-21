@@ -40,4 +40,4 @@ Libgdx utiliza una gran cantidad de librerías de terceros para poder proporcion
 ## Enlaces
 
 - [[Indice|Home]]
-- Siguiente sección: [[Objetivos y características]]
+- Siguiente sección: [[Objetivos y características|Objetivos y caracteristicas]]
