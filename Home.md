@@ -41,18 +41,18 @@
 
 - 9.[[Manejo de entrada]]
 
-    - 9.1. [[Configuración y consultas]]
-    - 9.2. [[Mouse, Touch y Teclado]]
+    - 9.1. [[Configuración y consultas|Configuracion y consultas]]
+    - 9.2. [[Mouse, Touch y Teclado|Mouse Touch y Teclado]]
         - 9.2.1. [[Polling]]
         - 9.2.2. [[Manejo de eventos]]
     - 9.3. [[Controladores]]
-    - 9.4. [[Detección de gestos]]
+    - 9.4. [[Detección de gestos|Deteccion de gestos]]
     - 9.5. [[Entrada simple de texto]]
-    - 9.6. [[Acelerómetro]]
-    - 9.7. [[Brújula]]
-    - 9.8. [[Vibración]]
+    - 9.6. [[Acelerómetro|Acelerometro]]
+    - 9.7. [[Brújula|Brujula]]
+    - 9.8. [[Vibración|Vibracion]]
     - 9.9. [[Visibilidad del cursos y captura]]
-    - 9.10. [[Captura de los botones Back y Menú]]
+    - 9.10. [[Captura de los botones Back y Menú|Captura de los botones Back y Menu]]
     - 9.11. [[Teclado en pantalla]]
 
 - 10.[[Manejo de memoria]]
@@ -60,11 +60,11 @@
 - 11.[[Audio]]
     
     - 11.1. [[Efectos de sonido]]
-    - 11.2. [[Streaming de música]]
-    - 11.3. [[Reproducción de audio PCM]]
-    - 11.4. [[Grabación de audio PCM]]
+    - 11.2. [[Streaming de música|Streaming de musica]]
+    - 11.3. [[Reproducción de audio PCM|Reproduccion de audio PCM]]
+    - 11.4. [[Grabación de audio PCM|Grabacion de audio PCM]]
 
-- 12.[[Gráficos]]
+- 12.[[Gráficos|Graficos]]
 
     - 12.1. [[Fullscreen y VSync]]
     - 12.2. [[Renderizado continuo y no-continuo]]
@@ -77,11 +77,11 @@
         - 12.5.4. [[Shaders]]
         - 12.5.5. [[Frame Buffer Objects]]
 
-- 13.[[Gráficos 2D]]
+- 13.[[Gráficos 2D|Graficos 2D]]
 
-    - 13.1. [[SpriteBatch, TextureRegions, y Sprite]]
+    - 13.1. [[SpriteBatch, TextureRegions y Sprite|SpriteBatch TextureRegions y Sprite]]
     - 13.2. [[Animaciones 2D]]
-    - 13.3. [[Clipping, con el uso de ScissorStack]]
+    - 13.3. [[Clipping, con el uso de ScissorStack|Clipping con el uso de ScissorStack]]
     - 13.4. [[Orthographic camera]]
     - 13.5. [[NinePatches]]
     - 13.6. [[Bitmap Fonts]]
@@ -114,14 +114,14 @@
     - 16.4. [[Reflection]]
     - 16.5. [[jnigen]]
 
-- 17.[[Utilidades para cálculos matemáticos]]
+- 17.[[Utilidades para cálculos matemáticos|Utilidades para calculos matematicos]]
 
     - 17.1. [[Interpolation]]
-    - 17.2. [[Vectors, Matrices, Quaternions]]
-    - 17.3. [[Circles, Planes, Rays, etc.]]
-    - 17.4. [[Path interface & Splines]]
+    - 17.2. [[Vectors, Matrices, Quaternions|Vectors Matrices Quaternions]]
+    - 17.3. [[Circles, Planes, Rays, etc.|Circles Planes Rays etc.]]
+    - 17.4. [[Path interface & Splines|Path interface y Splines]]
 
-- 18.[[Física]]
+- 18.[[Física|Fisica]]
     
     - 18.1. [[Box2D]]
     - 18.2. [[Bullet Physics]]
@@ -149,7 +149,7 @@
     - 22.3. [[NextPeer en Libgdx]]
     - 22.4. [[Google Play Game Services en LibGDX]]
 
-- 23.[[Artículos]]
+- 23.[[Artículos|Articulos]]
     
     - 23.1. [[Getting Help]]
     - 23.2. [[External Tutorials]]
