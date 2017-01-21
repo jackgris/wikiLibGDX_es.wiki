@@ -28,7 +28,7 @@
     - 4.4. [[Querying]]
     - 4.5. [[Logging]]
     - 4.6. [[Threading]]
-    - 4.7. [[Interfaces con código específico a la plataforma]]
+    - 4.7. [[Interfaces con código específico a la plataforma|Interfaces con codigo especifico a la plataforma]]
 
 - 5.[[Un juego sencillo]]
     - 5.1. [[Extendiendo del juego sencillo]]
