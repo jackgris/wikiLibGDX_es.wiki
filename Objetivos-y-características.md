@@ -13,5 +13,5 @@ Mire la siguiente dirección [libgdx.badlogicgames.com/features](http://libgdx.b
 ## Enlaces
 
 - [[Indice|Home]]
-- Sección anterior: [[Introducción]]
+- Sección anterior: [[Introducción|Introduccion]]
 - Siguiente sección: [[Soporte y comunidad]]
