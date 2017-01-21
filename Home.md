@@ -1,6 +1,6 @@
 ![logo](https://raw.githubusercontent.com/Jackgris/wikiLibGDX_es/master/eBook/images/introduccion/libgdx.png)
 
-#**[[¿Buscas ayuda?|Getting Help]]
+#**[[¿Buscas ayuda?|Getting Help]]**
 
 - 1.[[Introducción|Introduccion]]
     - 1.1. [[Objetivos y características]]
