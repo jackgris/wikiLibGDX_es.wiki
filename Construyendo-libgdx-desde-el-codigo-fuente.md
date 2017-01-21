@@ -36,4 +36,4 @@ Tenemos una solución especial llamada [jnigen](https://github.com/libgdx/libgdx
 
 - [[Indice|Home]]
 - Sección anterior: [[Corriendo tests]]
-- Siguiente sección: ][Aplicación del framework|Aplicacion del framework]]
+- Siguiente sección: [[Aplicación del framework|Aplicacion del framework]]
