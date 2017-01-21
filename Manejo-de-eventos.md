@@ -175,6 +175,6 @@ Luego, en su procesador de entrada:
 
 ## Enlaces
 
-- [Indice|Home]]
+- [[Indice|Home]]
 - Sección anterior: [[Polling]]
 - Siguiente sección: [[Controladores]]
