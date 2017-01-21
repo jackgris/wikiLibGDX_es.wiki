@@ -220,6 +220,6 @@ Para obtener más información sobre los métodos disponibles, verifique el [Jav
 
 ## Enlaces
 
-- [[Indice]]
+- [[Indice|Home]]
 - Sección anterior: [[Extendiendo del juego sencillo]]
 - Siguiente sección: [[Redes]]
