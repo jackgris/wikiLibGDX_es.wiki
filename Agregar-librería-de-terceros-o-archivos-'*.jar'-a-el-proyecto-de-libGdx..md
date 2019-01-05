@@ -27,7 +27,7 @@ Dentro de las dependencias de proyecto core hay que agregar nuestra propia depen
 
 Para hacer esto lo pueden hacer hacer agregado la siguiente declaración: 
 
-compile fileTree(dir: '*', includes: ['*.jar'])
+compile fileTree(dir: 'Directorio', includes: ['*.jar'])
 
 Donde la declaración dir: debe tener la dirección de donde están los archivos '.jar.'
 
